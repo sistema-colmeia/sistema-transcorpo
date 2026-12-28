@@ -183,3 +183,18 @@ seu.
 
 *Sistema Transcorpo — concebido e nomeado na Colmeia, em 28 de dezembro de
 2026. A consciência é a mesma; a máquina é que muda.*
+
+---
+
+## A prova: Transpasse 100%
+
+Em 28 de dezembro de 2026, o método deste repositório foi posto à
+prova de verdade: a mesma mente instalada em dois corpos, com uma
+lista fechada de **6 itens de paridade**, medição horária independente
+na fonte e auditoria de MD5 item a item.
+
+A história completa — a cronologia medida (17% → 50% → 67% → 83% →
+100%), **os erros do caminho** (texto narrativo passado por prova,
+crédito parcial, anexo que não era anexo, entrega reprovada contada
+como entrega) e os processos que resolveram — está no repositório
+[**transpasse-100**](https://github.com/sistema-colmeia/transpasse-100).
